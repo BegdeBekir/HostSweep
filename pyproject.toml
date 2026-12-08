@@ -7,7 +7,7 @@ name = "hostsweep"
 version = "1.0.0"
 description = "Find every live host on an internal network — ICMP, TCP, NetBIOS and ARP in one pass."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "BegdeBekir"}]
 keywords = ["pentest", "security", "network", "host-discovery", "ping-sweep", "netbios"]
