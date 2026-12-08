@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hostsweep"
+version = "1.0.0"
+description = "Find every live host on an internal network — ICMP, TCP, NetBIOS and ARP in one pass."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "host-discovery", "ping-sweep", "netbios"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/HostSweep"
+Issues = "https://github.com/BegdeBekir/HostSweep/issues"
+
+[project.scripts]
+hostsweep = "hostsweep.cli:main"
+
+[tool.setuptools]
+packages = ["hostsweep"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
