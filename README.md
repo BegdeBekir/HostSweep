@@ -4,6 +4,10 @@
 
 **Find every live host on an internal network — ICMP, TCP, NetBIOS and ARP in one pass.**
 
+![HostSweep — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 HostSweep answers the first question of an internal test: *what is alive?* Many Windows hosts drop ICMP, so it combines
 four methods and lists the host as soon as one of them answers. For every host it also collects the names an attacker
 would see — reverse DNS, NetBIOS computer and domain name, whether it is a domain controller — the MAC address and vendor

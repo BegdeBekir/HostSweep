@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1059" height="420" viewBox="0 0 1059 420" role="img" aria-label="hostsweep — network lab (Samba AD + services)">
+<rect width="1059" height="420" rx="10" fill="#0d1117"/>
+<rect width="1059" height="30" rx="10" fill="#161b22"/><rect y="20" width="1059" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="529" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">hostsweep — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">hostsweep 10.77.0.0/24 --exclude 10.77.0.1</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">HOST         FOUND BY              DNS NAME  NETBIOS  DOMAIN  DC   MAC                VENDOR  OS (TTL)    OPEN TCP</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">-----------  --------------------  --------  -------  ------  ---  -----------------  ------  ----------  -----------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">10.77.0.10   icmp, tcp, nbns, arp            DC01     LAB     yes  b0:4a:c0:a9:21:76          Linux/Unix  135, 139, 445</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">10.77.0.20   icmp, tcp, arp                                   no   ce:59:19:fd:82:1d          Linux/Unix  80, 139, 443, 445, 8080</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">10.77.0.21   icmp, tcp, arp                                   no   9a:14:7c:e0:1b:82          Linux/Unix  80, 443, 445, 8080</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">10.77.0.30   icmp, tcp, arp                                   no   c2:78:14:ef:44:66          Linux/Unix</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">10.77.0.31   icmp, tcp, arp                                   no   42:f9:f2:e1:0a:aa          Linux/Unix</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">10.77.0.32   icmp, tcp, arp                                   no   d2:c6:8a:a3:3c:25          Linux/Unix</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">10.77.0.33   icmp, tcp, arp                                   no   32:1e:c1:3b:ce:e4          Linux/Unix</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">10.77.0.34   icmp, tcp, arp                                   no   a6:61:73:b1:9b:b6          Linux/Unix</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">10.77.0.35   icmp, tcp, arp                                   no   fa:06:3b:0f:9a:98          Linux/Unix</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">10.77.0.40   icmp, tcp, arp                                   no   5a:64:79:7e:cc:f9          Linux/Unix  80</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">10.77.0.41   icmp, tcp, arp                                   no   1e:81:fa:cc:f9:dc          Linux/Unix  80, 443</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">10.77.0.42   icmp, tcp, arp                                   no   da:c1:3b:fc:14:82          Linux/Unix  8080</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">10.77.0.50   icmp, tcp, arp                                   no   66:3f:4a:95:85:2e          Linux/Unix  22, 80, 443</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">10.77.0.51   icmp, tcp, arp                                   no   0a:60:34:cf:a3:64          Linux/Unix  3389</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">10.77.0.60   icmp, tcp, arp                                   no   66:8a:4e:35:e2:c4          Linux/Unix  22</tspan></text>
+<text x="20" y="395"><tspan fill="#c9d1d9">10.77.0.100  icmp, tcp                                        no                              Linux/Unix  22, 80, 443, 5985</tspan></text>
+</g>
+</svg>
